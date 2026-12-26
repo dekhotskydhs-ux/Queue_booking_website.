@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christmas Queue</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>🎄 CHRISTMAS QUEUE 🎄</h1>
+        <p>ระบบจองคิวออนไลน์</p>
+    </header>
+
+    <main>
+
+        <section class="booking">
+            <h2>🎁 จองคิวของคุณ</h2>
+
+            <form id="bookingForm">
+
+                <label>ชื่อผู้จอง</label>
+                <input type="text" id="name" required>
+
+                <label>ประเภทบริการ</label>
+                <select id="service" required>
+                    <option value="">เลือกบริการ</option>
+                    <option value="ทั่วไป">จองคิวทั่วไป</option>
+                    <option value="กิจกรรม">กิจกรรมคริสต์มาส</option>
+                </select>
+
+                <label>วันที่</label>
+                <input type="date" id="date" required>
+
+                <label>เวลา</label>
+                <input type="time" id="time" required>
+
+                <button type="submit">ยืนยันการจอง</button>
+
+            </form>
+        </section>
+
+        <section class="queue">
+            <h2>📋 รายการคิวทั้งหมด</h2>
+
+            <div id="queueList">
+                กำลังโหลดข้อมูล...
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
